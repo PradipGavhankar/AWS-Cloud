@@ -239,7 +239,7 @@ Peak Scaling Month ≈ $322
 
 # ✅ Best Practices
 
-✔ Multi-AZ deployment  
+✔ Multi-AZ Availability Zone deployment  
 ✔ Enable CloudTrail  
 ✔ Enable GuardDuty  
 ✔ IAM least privilege  
@@ -321,25 +321,6 @@ Status: Stable
 
 ---
 
-# 📂 Git Commands
-
-```bash
-# Check existing remote
-git remote -v
-
-# Remove wrong remote
-git remote remove origin
-
-# Add correct remote
-git remote add origin https://github.com/PradipGavhankar/AWS-Cloud.git
-
-# Push to GitHub
-git push -u origin main
-
-git add .
-git commit -m "AWS FinOps structure"
-git push
-```
 
 ---
 
